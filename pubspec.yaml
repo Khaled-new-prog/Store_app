@@ -1,0 +1,49 @@
+name: store_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  cupertino_icons: ^1.0.8
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  connectivity_plus: ^5.0.2
+  http: ^1.2.0
+  path_provider: ^2.1.5
+  firebase_core: ^2.19.0
+  cloud_firestore: ^4.17.5
+  firebase_storage: ^11.6.0
+  image_picker: ^1.0.4
+  firebase_auth: ^4.16.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  build_runner: ^2.4.6
+  flutter_launcher_icons: ^0.10.0
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assests/images/store_icon.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assests/images/
+
+  fonts:
+    - family: Orbitron
+      fonts:
+        - asset: assests/fonts/Orbitron-Regular.ttf
+        - asset: assests/fonts/Orbitron-Bold.ttf
